@@ -1,0 +1,15 @@
+{
+  "name": "@sizls/pluck-bureau-examples",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Runnable examples for every Pluck Bureau program — one folder per program, each loadable in StackBlitz.",
+  "license": "MIT",
+  "author": "Jason Comes",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sizls/pluck-bureau-examples"
+  },
+  "workspaces": [
+    "*"
+  ]
+}

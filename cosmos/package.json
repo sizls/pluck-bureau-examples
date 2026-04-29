@@ -1,0 +1,14 @@
+{
+  "name": "@sizls/pluck-bureau-example-cosmos",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "tsx index.ts"
+  },
+  "dependencies": {
+    "@sizls/pluck-bureau-cosmos": "latest",
+    "@sizls/pluck-bureau-core": "latest",
+    "tsx": "^4.0.0"
+  }
+}
