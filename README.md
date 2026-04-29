@@ -82,6 +82,7 @@ For example, [stingray](https://stackblitz.com/github/sizls/pluck-bureau-example
 | Election | ELECTION-DAY-WATCH — Election-day integrity watch | [`election-day-watch/`](./election-day-watch) |
 | Meta-dossier | SCIF-AUDIT — Co-signed observation chain per SCIF | [`scif-audit/`](./scif-audit) |
 | Meta-dossier | PHARMA-MIRROR — Signed chain-of-custody per pharma lot | [`pharma-mirror/`](./pharma-mirror) |
+| Meta-dossier | AUTONOMY-LEDGER — Signed black-box cassette per autonomous mission | [`autonomy-ledger/`](./autonomy-ledger) |
 
 ## License
 
