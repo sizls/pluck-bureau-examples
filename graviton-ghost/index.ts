@@ -1,6 +1,6 @@
-// Graviton Ghost — Pluck Bureau example.
+// Graviton Ghost — Pluck example.
 //
-// Mirrors the canonical `pluck bureau graviton-ghost demo` flow by invoking
+// Mirrors the canonical `pluck graviton-ghost demo` flow by invoking
 // the plugin's exported `dispatch` directly. The plugin generates a
 // fresh operator key, builds a Directive system via `createGravitonGhostSystem`,
 // runs the in-memory demo, and prints structured output.
@@ -9,9 +9,9 @@
 //   npm install && npm start
 //
 // Or open this folder in StackBlitz:
-//   https://stackblitz.com/github/sizls/pluck-bureau-examples/tree/main/graviton-ghost?file=index.ts
+//   https://stackblitz.com/github/sizls/pluck-examples/tree/main/graviton-ghost?file=index.ts
 
-import { gravitonGhostPlugin } from "@sizls/pluck-bureau-graviton-ghost";
+import { gravitonGhostPlugin } from "@sizls/pluck-graviton-ghost";
 
 console.log("graviton-ghost/example: Graviton Ghost — running canonical demo...");
 console.log("graviton-ghost/example: tagline = " + gravitonGhostPlugin.tagline);

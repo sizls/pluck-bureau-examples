@@ -1,6 +1,6 @@
-// Celeste — Pluck Bureau example.
+// Celeste — Pluck example.
 //
-// Mirrors the canonical `pluck bureau celeste demo` flow by invoking
+// Mirrors the canonical `pluck celeste demo` flow by invoking
 // the plugin's exported `dispatch` directly. The plugin generates a
 // fresh operator key, builds a Directive system via `createCelesteSystem`,
 // runs the in-memory demo, and prints structured output.
@@ -9,9 +9,9 @@
 //   npm install && npm start
 //
 // Or open this folder in StackBlitz:
-//   https://stackblitz.com/github/sizls/pluck-bureau-examples/tree/main/celeste?file=index.ts
+//   https://stackblitz.com/github/sizls/pluck-examples/tree/main/celeste?file=index.ts
 
-import { celestePlugin } from "@sizls/pluck-bureau-celeste";
+import { celestePlugin } from "@sizls/pluck-celeste";
 
 console.log("celeste/example: Celeste — running canonical demo...");
 console.log("celeste/example: tagline = " + celestePlugin.tagline);

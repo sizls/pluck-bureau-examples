@@ -1,8 +1,8 @@
-// Autonomy-Ledger — Pluck Bureau example.
+// Autonomy-Ledger — Pluck example.
 //
 // Meta-dossier program: every autonomous decision under signed
 // chain-of-custody. Black box becomes glass box. Composes 7 substrate
-// Bureau programs (EMBODIED-LEDGER, ICARUS, IGNITION, KNOB, HIVE,
+// Pluck programs (EMBODIED-LEDGER, ICARUS, IGNITION, KNOB, HIVE,
 // CELESTE, EVIDENCE-LOCKER) into a single signed envelope per
 // autonomous-platform per mission.
 //
@@ -15,7 +15,7 @@
 //   npm install && npm start
 //
 // Or open this folder in StackBlitz:
-//   https://stackblitz.com/github/sizls/pluck-bureau-examples/tree/main/autonomy-ledger?file=index.ts
+//   https://stackblitz.com/github/sizls/pluck-examples/tree/main/autonomy-ledger?file=index.ts
 
 import { createHash } from "node:crypto";
 import {
@@ -23,7 +23,7 @@ import {
   digestCanonicalJson,
   dossierMerkleRoot,
   fingerprintPrivateKey,
-} from "@sizls/pluck-bureau-autonomy-ledger";
+} from "@sizls/pluck-autonomy-ledger";
 import { generateOperatorKey } from "@sizls/pluck-bureau-core";
 
 const flush = (n = 60) =>

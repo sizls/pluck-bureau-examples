@@ -1,6 +1,6 @@
-# Neuro Consent — Pluck Bureau example
+# Neuro Consent — Pluck example
 
-Runnable example for [`@sizls/pluck-bureau-neuro-consent`](https://www.npmjs.com/package/@sizls/pluck-bureau-neuro-consent).
+Runnable example for [`@sizls/pluck-neuro-consent`](https://www.npmjs.com/package/@sizls/pluck-neuro-consent).
 
 > Neuro-consent attestor — BCI-data consent proofs.
 
@@ -16,7 +16,7 @@ npm start
 Open this URL in your browser:
 
 ```
-https://stackblitz.com/github/sizls/pluck-bureau-examples/tree/main/neuro-consent?file=index.ts
+https://stackblitz.com/github/sizls/pluck-examples/tree/main/neuro-consent?file=index.ts
 ```
 
 ## What it does
@@ -25,14 +25,14 @@ The script generates a fresh operator key, runs the canonical in-memory
 demo flow for the program, prints structured output (signed proofs,
 dossier counts, envelope hashes), and exits cleanly.
 
-The flow mirrors what `pluck bureau neuro-consent demo` (or the program's
+The flow mirrors what `pluck neuro-consent demo` (or the program's
 documented public surface, for the imperative-only programs) does
 under the hood — see the
-[source plugin](https://github.com/sizls/pluck/tree/main/packages/pluck-bureau-neuro-consent/src/plugin.ts)
+[source plugin](https://github.com/sizls/pluck/tree/main/packages/pluck-Pluck-neuro-consent/src/plugin.ts)
 for the exact reference.
 
 ## See also
 
-- [Pluck Bureau docs](https://docs.pluck.run/docs/bureau/neuro-consent)
-- [Source package](https://github.com/sizls/pluck/tree/main/packages/pluck-bureau-neuro-consent)
-- [Browse all 48 examples](https://github.com/sizls/pluck-bureau-examples)
+- [Pluck docs](https://docs.pluck.run/docs/programs/neuro-consent)
+- [Source package](https://github.com/sizls/pluck/tree/main/packages/pluck-Pluck-neuro-consent)
+- [Browse all 48 examples](https://github.com/sizls/pluck-examples)

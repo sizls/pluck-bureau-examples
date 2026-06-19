@@ -1,5 +1,5 @@
 {
-  "name": "@sizls/pluck-bureau-example-thermal-afterglow",
+  "name": "@sizls/pluck-example-thermal-afterglow",
   "version": "0.0.0",
   "private": true,
   "type": "module",
@@ -7,7 +7,7 @@
     "start": "tsx index.ts"
   },
   "dependencies": {
-    "@sizls/pluck-bureau-thermal-afterglow": "latest",
+    "@sizls/pluck-thermal-afterglow": "latest",
     "@sizls/pluck-bureau-core": "latest",
     "tsx": "^4.0.0"
   }

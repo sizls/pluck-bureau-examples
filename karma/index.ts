@@ -1,6 +1,6 @@
-// Karma — Pluck Bureau example.
+// Karma — Pluck example.
 //
-// Mirrors the canonical `pluck bureau karma demo` flow by invoking
+// Mirrors the canonical `pluck karma demo` flow by invoking
 // the plugin's exported `dispatch` directly. The plugin generates a
 // fresh operator key, builds a Directive system via `createKarmaSystem`,
 // runs the in-memory demo, and prints structured output.
@@ -9,9 +9,9 @@
 //   npm install && npm start
 //
 // Or open this folder in StackBlitz:
-//   https://stackblitz.com/github/sizls/pluck-bureau-examples/tree/main/karma?file=index.ts
+//   https://stackblitz.com/github/sizls/pluck-examples/tree/main/karma?file=index.ts
 
-import { karmaPlugin } from "@sizls/pluck-bureau-karma";
+import { karmaPlugin } from "@sizls/pluck-karma";
 
 console.log("karma/example: Karma — running canonical demo...");
 console.log("karma/example: tagline = " + karmaPlugin.tagline);

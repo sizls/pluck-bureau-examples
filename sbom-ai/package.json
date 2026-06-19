@@ -1,5 +1,5 @@
 {
-  "name": "@sizls/pluck-bureau-example-sbom-ai",
+  "name": "@sizls/pluck-example-sbom-ai",
   "version": "0.0.0",
   "private": true,
   "type": "module",
@@ -7,7 +7,7 @@
     "start": "tsx index.ts"
   },
   "dependencies": {
-    "@sizls/pluck-bureau-sbom-ai": "latest",
+    "@sizls/pluck-sbom-ai": "latest",
     "@sizls/pluck-bureau-core": "latest",
     "tsx": "^4.0.0"
   }

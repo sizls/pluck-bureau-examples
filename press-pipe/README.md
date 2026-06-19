@@ -1,6 +1,6 @@
-# Press Pipe — Pluck Bureau example
+# Press Pipe — Pluck example
 
-Runnable example for [`@sizls/pluck-bureau-press-pipe`](https://www.npmjs.com/package/@sizls/pluck-bureau-press-pipe).
+Runnable example for [`@sizls/pluck-press-pipe`](https://www.npmjs.com/package/@sizls/pluck-press-pipe).
 
 > Newsroom evidence pipe — signed source-to-publication trail.
 
@@ -16,7 +16,7 @@ npm start
 Open this URL in your browser:
 
 ```
-https://stackblitz.com/github/sizls/pluck-bureau-examples/tree/main/press-pipe?file=index.ts
+https://stackblitz.com/github/sizls/pluck-examples/tree/main/press-pipe?file=index.ts
 ```
 
 ## What it does
@@ -25,14 +25,14 @@ The script generates a fresh operator key, runs the canonical in-memory
 demo flow for the program, prints structured output (signed proofs,
 dossier counts, envelope hashes), and exits cleanly.
 
-The flow mirrors what `pluck bureau press-pipe demo` (or the program's
+The flow mirrors what `pluck press-pipe demo` (or the program's
 documented public surface, for the imperative-only programs) does
 under the hood — see the
-[source plugin](https://github.com/sizls/pluck/tree/main/packages/pluck-bureau-press-pipe/src/plugin.ts)
+[source plugin](https://github.com/sizls/pluck/tree/main/packages/pluck-Pluck-press-pipe/src/plugin.ts)
 for the exact reference.
 
 ## See also
 
-- [Pluck Bureau docs](https://docs.pluck.run/docs/bureau/press-pipe)
-- [Source package](https://github.com/sizls/pluck/tree/main/packages/pluck-bureau-press-pipe)
-- [Browse all 48 examples](https://github.com/sizls/pluck-bureau-examples)
+- [Pluck docs](https://docs.pluck.run/docs/programs/press-pipe)
+- [Source package](https://github.com/sizls/pluck/tree/main/packages/pluck-Pluck-press-pipe)
+- [Browse all 48 examples](https://github.com/sizls/pluck-examples)

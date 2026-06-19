@@ -1,6 +1,6 @@
-// Tempest Witness — Pluck Bureau example.
+// Tempest Witness — Pluck example.
 //
-// Mirrors the canonical `pluck bureau tempest-witness demo` flow by invoking
+// Mirrors the canonical `pluck tempest-witness demo` flow by invoking
 // the plugin's exported `dispatch` directly. The plugin generates a
 // fresh operator key, builds a Directive system via `createTempestWitnessSystem`,
 // runs the in-memory demo, and prints structured output.
@@ -9,9 +9,9 @@
 //   npm install && npm start
 //
 // Or open this folder in StackBlitz:
-//   https://stackblitz.com/github/sizls/pluck-bureau-examples/tree/main/tempest-witness?file=index.ts
+//   https://stackblitz.com/github/sizls/pluck-examples/tree/main/tempest-witness?file=index.ts
 
-import { tempestWitnessPlugin } from "@sizls/pluck-bureau-tempest-witness";
+import { tempestWitnessPlugin } from "@sizls/pluck-tempest-witness";
 
 console.log("tempest-witness/example: Tempest Witness — running canonical demo...");
 console.log("tempest-witness/example: tagline = " + tempestWitnessPlugin.tagline);

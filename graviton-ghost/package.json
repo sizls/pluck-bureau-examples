@@ -1,5 +1,5 @@
 {
-  "name": "@sizls/pluck-bureau-example-graviton-ghost",
+  "name": "@sizls/pluck-example-graviton-ghost",
   "version": "0.0.0",
   "private": true,
   "type": "module",
@@ -7,7 +7,7 @@
     "start": "tsx index.ts"
   },
   "dependencies": {
-    "@sizls/pluck-bureau-graviton-ghost": "latest",
+    "@sizls/pluck-graviton-ghost": "latest",
     "@sizls/pluck-bureau-core": "latest",
     "tsx": "^4.0.0"
   }

@@ -1,6 +1,6 @@
-// Icarus — Pluck Bureau example.
+// Icarus — Pluck example.
 //
-// Mirrors the canonical `pluck bureau icarus demo` flow by invoking
+// Mirrors the canonical `pluck icarus demo` flow by invoking
 // the plugin's exported `dispatch` directly. The plugin generates a
 // fresh operator key, builds a Directive system via `createIcarusSystem`,
 // runs the in-memory demo, and prints structured output.
@@ -9,9 +9,9 @@
 //   npm install && npm start
 //
 // Or open this folder in StackBlitz:
-//   https://stackblitz.com/github/sizls/pluck-bureau-examples/tree/main/icarus?file=index.ts
+//   https://stackblitz.com/github/sizls/pluck-examples/tree/main/icarus?file=index.ts
 
-import { icarusPlugin } from "@sizls/pluck-bureau-icarus";
+import { icarusPlugin } from "@sizls/pluck-icarus";
 
 console.log("icarus/example: Icarus — running canonical demo...");
 console.log("icarus/example: tagline = " + icarusPlugin.tagline);

@@ -1,6 +1,6 @@
-// Policy Auction — Pluck Bureau example.
+// Policy Auction — Pluck example.
 //
-// Mirrors the canonical `pluck bureau policy-auction demo` flow by invoking
+// Mirrors the canonical `pluck trust policy-auction demo` flow by invoking
 // the plugin's exported `dispatch` directly. The plugin generates a
 // fresh operator key, builds a Directive system via `createPolicyAuctionSystem`,
 // runs the in-memory demo, and prints structured output.
@@ -9,9 +9,9 @@
 //   npm install && npm start
 //
 // Or open this folder in StackBlitz:
-//   https://stackblitz.com/github/sizls/pluck-bureau-examples/tree/main/policy-auction?file=index.ts
+//   https://stackblitz.com/github/sizls/pluck-examples/tree/main/policy-auction?file=index.ts
 
-import { policyAuctionPlugin } from "@sizls/pluck-bureau-policy-auction";
+import { policyAuctionPlugin } from "@sizls/pluck-policy-auction";
 
 console.log("policy-auction/example: Policy Auction — running canonical demo...");
 console.log("policy-auction/example: tagline = " + policyAuctionPlugin.tagline);

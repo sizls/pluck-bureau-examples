@@ -1,6 +1,6 @@
-# Pharma-Mirror — Pluck Bureau example
+# Pharma-Mirror — Pluck example
 
-Runnable example for [`@sizls/pluck-bureau-pharma-mirror`](https://www.npmjs.com/package/@sizls/pluck-bureau-pharma-mirror).
+Runnable example for [`@sizls/pluck-pharma-mirror`](https://www.npmjs.com/package/@sizls/pluck-pharma-mirror).
 
 > Every pill, every trial, every patient under signed chain-of-custody. Theranos-shape frauds become cryptographic contradictions — one CLI command ships an FDA-grade cassette per pharma lot per audit window.
 
@@ -16,7 +16,7 @@ npm start
 Open this URL in your browser:
 
 ```
-https://stackblitz.com/github/sizls/pluck-bureau-examples/tree/main/pharma-mirror?file=index.ts
+https://stackblitz.com/github/sizls/pluck-examples/tree/main/pharma-mirror?file=index.ts
 ```
 
 ## What it does
@@ -30,13 +30,13 @@ cross-program window for the same lot, takes a 1-of-1 peer GOSSIP
 cosign over the divergences-only Merkle root, and prints the
 finalized dossier digest + lot id + divergence count + cosign count.
 
-This mirrors what `pluck bureau pharma-mirror demo` does under the hood —
+This mirrors what `pluck pharma-mirror demo` does under the hood —
 see the
-[source plugin](https://github.com/sizls/pluck/tree/main/packages/pluck-bureau-pharma-mirror/src/plugin.ts)
+[source plugin](https://github.com/sizls/pluck/tree/main/packages/pluck-Pluck-pharma-mirror/src/plugin.ts)
 for the full reference.
 
 ## See also
 
-- [Pluck Bureau docs](https://docs.pluck.run/docs/bureau/pharma-mirror)
-- [Source package](https://github.com/sizls/pluck/tree/main/packages/pluck-bureau-pharma-mirror)
-- [Browse all examples](https://github.com/sizls/pluck-bureau-examples)
+- [Pluck docs](https://docs.pluck.run/docs/programs/pharma-mirror)
+- [Source package](https://github.com/sizls/pluck/tree/main/packages/pluck-Pluck-pharma-mirror)
+- [Browse all examples](https://github.com/sizls/pluck-examples)

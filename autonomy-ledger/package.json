@@ -1,5 +1,5 @@
 {
-  "name": "@sizls/pluck-bureau-example-autonomy-ledger",
+  "name": "@sizls/pluck-example-autonomy-ledger",
   "version": "0.0.0",
   "private": true,
   "type": "module",
@@ -7,7 +7,7 @@
     "start": "tsx index.ts"
   },
   "dependencies": {
-    "@sizls/pluck-bureau-autonomy-ledger": "latest",
+    "@sizls/pluck-autonomy-ledger": "latest",
     "@sizls/pluck-bureau-core": "latest",
     "tsx": "^4.0.0"
   }

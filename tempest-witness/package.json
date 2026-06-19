@@ -1,5 +1,5 @@
 {
-  "name": "@sizls/pluck-bureau-example-tempest-witness",
+  "name": "@sizls/pluck-example-tempest-witness",
   "version": "0.0.0",
   "private": true,
   "type": "module",
@@ -7,7 +7,7 @@
     "start": "tsx index.ts"
   },
   "dependencies": {
-    "@sizls/pluck-bureau-tempest-witness": "latest",
+    "@sizls/pluck-tempest-witness": "latest",
     "@sizls/pluck-bureau-core": "latest",
     "tsx": "^4.0.0"
   }

@@ -1,10 +1,10 @@
-# Pluck Bureau Examples
+# Pluck Examples
 
-Runnable, self-contained examples for every program shipped under [Pluck Bureau](https://docs.pluck.run/docs/bureau).
+Runnable, self-contained examples for every program shipped under [Pluck](https://docs.pluck.run/docs/programs).
 
-Each subfolder corresponds to one Bureau program — 48 in total. Every example is a tiny Node.js + TypeScript script that:
+Each subfolder corresponds to one Pluck program — 48 in total. Every example is a tiny Node.js + TypeScript script that:
 
-- Imports the program's published package (`@sizls/pluck-bureau-<id>`)
+- Imports the program's published package (`@sizls/pluck-<id>`)
 - Generates a fresh operator key
 - Runs the program's canonical in-memory demo flow
 - Prints the resulting proofs / dossier counts / envelope digests
@@ -23,10 +23,10 @@ npm start
 Open this URL pattern in your browser, replacing `<program-id>` with the folder name:
 
 ```
-https://stackblitz.com/github/sizls/pluck-bureau-examples/tree/main/<program-id>?file=index.ts
+https://stackblitz.com/github/sizls/pluck-examples/tree/main/<program-id>?file=index.ts
 ```
 
-For example, [stingray](https://stackblitz.com/github/sizls/pluck-bureau-examples/tree/main/stingray?file=index.ts) opens the IMSI-catcher detector demo.
+For example, [stingray](https://stackblitz.com/github/sizls/pluck-examples/tree/main/stingray?file=index.ts) opens the IMSI-catcher detector demo.
 
 ## Programs
 

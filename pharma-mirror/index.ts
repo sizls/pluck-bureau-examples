@@ -1,8 +1,8 @@
-// Pharma-Mirror — Pluck Bureau example.
+// Pharma-Mirror — Pluck example.
 //
 // Meta-dossier program: every pill, every trial, every patient under
 // signed chain-of-custody. Theranos-shape frauds become cryptographic
-// contradictions. Composes 5 substrate Bureau programs (COUNTERFEIT-KILL,
+// contradictions. Composes 5 substrate Pluck programs (COUNTERFEIT-KILL,
 // TRIAL-SEAL, CITIZEN-LEDGER, WHISTLE, BOUNTY) into a single signed
 // envelope per pharma lot per audit window.
 //
@@ -14,7 +14,7 @@
 //   npm install && npm start
 //
 // Or open this folder in StackBlitz:
-//   https://stackblitz.com/github/sizls/pluck-bureau-examples/tree/main/pharma-mirror?file=index.ts
+//   https://stackblitz.com/github/sizls/pluck-examples/tree/main/pharma-mirror?file=index.ts
 
 import { createHash } from "node:crypto";
 import {
@@ -23,7 +23,7 @@ import {
   dossierMerkleRoot,
   fingerprintPrivateKey,
   signCanonicalBody,
-} from "@sizls/pluck-bureau-pharma-mirror";
+} from "@sizls/pluck-pharma-mirror";
 import { generateOperatorKey } from "@sizls/pluck-bureau-core";
 
 const sha256 = (s: string) => createHash("sha256").update(s).digest("hex");

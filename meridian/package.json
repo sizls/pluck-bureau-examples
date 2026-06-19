@@ -1,5 +1,5 @@
 {
-  "name": "@sizls/pluck-bureau-example-meridian",
+  "name": "@sizls/pluck-example-meridian",
   "version": "0.0.0",
   "private": true,
   "type": "module",
@@ -7,7 +7,7 @@
     "start": "tsx index.ts"
   },
   "dependencies": {
-    "@sizls/pluck-bureau-meridian": "latest",
+    "@sizls/pluck-meridian": "latest",
     "@sizls/pluck-bureau-core": "latest",
     "tsx": "^4.0.0"
   }

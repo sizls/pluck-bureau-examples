@@ -1,6 +1,6 @@
-// Sigil — Pluck Bureau example.
+// Sigil — Pluck example.
 //
-// Mirrors the canonical `pluck bureau sigil demo` flow by invoking
+// Mirrors the canonical `pluck sigil demo` flow by invoking
 // the plugin's exported `dispatch` directly. The plugin generates a
 // fresh operator key, builds a Directive system via `createSigilSystem`,
 // runs the in-memory demo, and prints structured output.
@@ -9,9 +9,9 @@
 //   npm install && npm start
 //
 // Or open this folder in StackBlitz:
-//   https://stackblitz.com/github/sizls/pluck-bureau-examples/tree/main/sigil?file=index.ts
+//   https://stackblitz.com/github/sizls/pluck-examples/tree/main/sigil?file=index.ts
 
-import { sigilPlugin } from "@sizls/pluck-bureau-sigil";
+import { sigilPlugin } from "@sizls/pluck-sigil";
 
 console.log("sigil/example: Sigil — running canonical demo...");
 console.log("sigil/example: tagline = " + sigilPlugin.tagline);

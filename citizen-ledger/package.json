@@ -1,5 +1,5 @@
 {
-  "name": "@sizls/pluck-bureau-example-citizen-ledger",
+  "name": "@sizls/pluck-example-citizen-ledger",
   "version": "0.0.0",
   "private": true,
   "type": "module",
@@ -7,7 +7,7 @@
     "start": "tsx index.ts"
   },
   "dependencies": {
-    "@sizls/pluck-bureau-citizen-ledger": "latest",
+    "@sizls/pluck-citizen-ledger": "latest",
     "@sizls/pluck-bureau-core": "latest",
     "tsx": "^4.0.0"
   }

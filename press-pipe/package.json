@@ -1,5 +1,5 @@
 {
-  "name": "@sizls/pluck-bureau-example-press-pipe",
+  "name": "@sizls/pluck-example-press-pipe",
   "version": "0.0.0",
   "private": true,
   "type": "module",
@@ -7,7 +7,7 @@
     "start": "tsx index.ts"
   },
   "dependencies": {
-    "@sizls/pluck-bureau-press-pipe": "latest",
+    "@sizls/pluck-press-pipe": "latest",
     "@sizls/pluck-bureau-core": "latest",
     "tsx": "^4.0.0"
   }

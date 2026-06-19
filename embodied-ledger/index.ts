@@ -1,6 +1,6 @@
-// Embodied Ledger — Pluck Bureau example.
+// Embodied Ledger — Pluck example.
 //
-// Mirrors the canonical `pluck bureau embodied-ledger demo` flow by invoking
+// Mirrors the canonical `pluck embodied-ledger demo` flow by invoking
 // the plugin's exported `dispatch` directly. The plugin generates a
 // fresh operator key, builds a Directive system via `createEmbodiedLedgerSystem`,
 // runs the in-memory demo, and prints structured output.
@@ -9,9 +9,9 @@
 //   npm install && npm start
 //
 // Or open this folder in StackBlitz:
-//   https://stackblitz.com/github/sizls/pluck-bureau-examples/tree/main/embodied-ledger?file=index.ts
+//   https://stackblitz.com/github/sizls/pluck-examples/tree/main/embodied-ledger?file=index.ts
 
-import { embodiedLedgerPlugin } from "@sizls/pluck-bureau-embodied-ledger";
+import { embodiedLedgerPlugin } from "@sizls/pluck-embodied-ledger";
 
 console.log("embodied-ledger/example: Embodied Ledger — running canonical demo...");
 console.log("embodied-ledger/example: tagline = " + embodiedLedgerPlugin.tagline);

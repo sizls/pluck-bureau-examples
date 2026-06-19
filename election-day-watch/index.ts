@@ -1,6 +1,6 @@
-// Election Day Watch — Pluck Bureau example.
+// Election Day Watch — Pluck example.
 //
-// Mirrors the canonical `pluck bureau election-day-watch demo` flow by invoking
+// Mirrors the canonical `pluck election-day-watch demo` flow by invoking
 // the plugin's exported `dispatch` directly. The plugin generates a
 // fresh operator key, builds a Directive system via `createElectionDayWatchSystem`,
 // runs the in-memory demo, and prints structured output.
@@ -9,9 +9,9 @@
 //   npm install && npm start
 //
 // Or open this folder in StackBlitz:
-//   https://stackblitz.com/github/sizls/pluck-bureau-examples/tree/main/election-day-watch?file=index.ts
+//   https://stackblitz.com/github/sizls/pluck-examples/tree/main/election-day-watch?file=index.ts
 
-import { electionDayWatchPlugin } from "@sizls/pluck-bureau-election-day-watch";
+import { electionDayWatchPlugin } from "@sizls/pluck-election-day-watch";
 
 console.log("election-day-watch/example: Election Day Watch — running canonical demo...");
 console.log("election-day-watch/example: tagline = " + electionDayWatchPlugin.tagline);

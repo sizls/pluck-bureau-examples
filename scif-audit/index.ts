@@ -1,8 +1,8 @@
-// SCIF-Audit — Pluck Bureau example.
+// SCIF-Audit — Pluck example.
 //
 // Meta-dossier program: every air-gapped facility under co-signed
 // observation. SCIF leak attempts get cryptographic indictments by
-// morning. Composes 6 substrate Bureau programs (MAGNETO-AIR,
+// morning. Composes 6 substrate Pluck programs (MAGNETO-AIR,
 // TEMPEST-WITNESS, EMBER, THERMAL-AFTERGLOW, POWER-LEDGER, GOSSIP)
 // into a single signed envelope per Sensitive Compartmented
 // Information Facility per audit window.
@@ -15,14 +15,14 @@
 //   npm install && npm start
 //
 // Or open this folder in StackBlitz:
-//   https://stackblitz.com/github/sizls/pluck-bureau-examples/tree/main/scif-audit?file=index.ts
+//   https://stackblitz.com/github/sizls/pluck-examples/tree/main/scif-audit?file=index.ts
 
 import {
   createScifAuditSystem,
   digestCanonicalJson,
   dossierMerkleRoot,
   fingerprintPrivateKey,
-} from "@sizls/pluck-bureau-scif-audit";
+} from "@sizls/pluck-scif-audit";
 import { generateOperatorKey } from "@sizls/pluck-bureau-core";
 
 const flush = (n = 60) => new Promise<void>((r) => { let i = 0; const tick = () => (++i >= n ? r() : setImmediate(tick)); setImmediate(tick); });

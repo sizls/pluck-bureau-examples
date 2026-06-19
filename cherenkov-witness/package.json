@@ -1,5 +1,5 @@
 {
-  "name": "@sizls/pluck-bureau-example-cherenkov-witness",
+  "name": "@sizls/pluck-example-cherenkov-witness",
   "version": "0.0.0",
   "private": true,
   "type": "module",
@@ -7,7 +7,7 @@
     "start": "tsx index.ts"
   },
   "dependencies": {
-    "@sizls/pluck-bureau-cherenkov-witness": "latest",
+    "@sizls/pluck-cherenkov-witness": "latest",
     "@sizls/pluck-bureau-core": "latest",
     "tsx": "^4.0.0"
   }

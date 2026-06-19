@@ -1,5 +1,5 @@
 {
-  "name": "@sizls/pluck-bureau-example-nuclei",
+  "name": "@sizls/pluck-example-nuclei",
   "version": "0.0.0",
   "private": true,
   "type": "module",
@@ -7,7 +7,7 @@
     "start": "tsx index.ts"
   },
   "dependencies": {
-    "@sizls/pluck-bureau-nuclei": "latest",
+    "@sizls/pluck-nuclei": "latest",
     "@sizls/pluck-bureau-core": "latest",
     "tsx": "^4.0.0"
   }

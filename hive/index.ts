@@ -1,6 +1,6 @@
-// Hive — Pluck Bureau example.
+// Hive — Pluck example.
 //
-// Mirrors the canonical `pluck bureau hive demo` flow by invoking
+// Mirrors the canonical `pluck hive demo` flow by invoking
 // the plugin's exported `dispatch` directly. The plugin generates a
 // fresh operator key, builds a Directive system via `createHiveSystem`,
 // runs the in-memory demo, and prints structured output.
@@ -9,9 +9,9 @@
 //   npm install && npm start
 //
 // Or open this folder in StackBlitz:
-//   https://stackblitz.com/github/sizls/pluck-bureau-examples/tree/main/hive?file=index.ts
+//   https://stackblitz.com/github/sizls/pluck-examples/tree/main/hive?file=index.ts
 
-import { hivePlugin } from "@sizls/pluck-bureau-hive";
+import { hivePlugin } from "@sizls/pluck-hive";
 
 console.log("hive/example: Hive — running canonical demo...");
 console.log("hive/example: tagline = " + hivePlugin.tagline);

@@ -1,6 +1,6 @@
-# Raven — Pluck Bureau example
+# Raven — Pluck example
 
-Runnable example for [`@sizls/pluck-bureau-raven`](https://www.npmjs.com/package/@sizls/pluck-bureau-raven).
+Runnable example for [`@sizls/pluck-raven`](https://www.npmjs.com/package/@sizls/pluck-raven).
 
 > Passive RF spectrum chain-of-custody — IQ → Welch-PSD → Merkle forest → Rekor.
 
@@ -16,7 +16,7 @@ npm start
 Open this URL in your browser:
 
 ```
-https://stackblitz.com/github/sizls/pluck-bureau-examples/tree/main/raven?file=index.ts
+https://stackblitz.com/github/sizls/pluck-examples/tree/main/raven?file=index.ts
 ```
 
 ## What it does
@@ -25,14 +25,14 @@ The script generates a fresh operator key, runs the canonical in-memory
 demo flow for the program, prints structured output (signed proofs,
 dossier counts, envelope hashes), and exits cleanly.
 
-The flow mirrors what `pluck bureau raven demo` (or the program's
+The flow mirrors what `pluck raven demo` (or the program's
 documented public surface, for the imperative-only programs) does
 under the hood — see the
-[source plugin](https://github.com/sizls/pluck/tree/main/packages/pluck-bureau-raven/src/plugin.ts)
+[source plugin](https://github.com/sizls/pluck/tree/main/packages/pluck-Pluck-raven/src/plugin.ts)
 for the exact reference.
 
 ## See also
 
-- [Pluck Bureau docs](https://docs.pluck.run/docs/bureau/raven)
-- [Source package](https://github.com/sizls/pluck/tree/main/packages/pluck-bureau-raven)
-- [Browse all 48 examples](https://github.com/sizls/pluck-bureau-examples)
+- [Pluck docs](https://docs.pluck.run/docs/programs/raven)
+- [Source package](https://github.com/sizls/pluck/tree/main/packages/pluck-Pluck-raven)
+- [Browse all 48 examples](https://github.com/sizls/pluck-examples)

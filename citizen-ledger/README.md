@@ -1,6 +1,6 @@
-# Citizen Ledger — Pluck Bureau example
+# Citizen Ledger — Pluck example
 
-Runnable example for [`@sizls/pluck-bureau-citizen-ledger`](https://www.npmjs.com/package/@sizls/pluck-bureau-citizen-ledger).
+Runnable example for [`@sizls/pluck-citizen-ledger`](https://www.npmjs.com/package/@sizls/pluck-citizen-ledger).
 
 > Civic-record attestor — public-record integrity proofs.
 
@@ -16,7 +16,7 @@ npm start
 Open this URL in your browser:
 
 ```
-https://stackblitz.com/github/sizls/pluck-bureau-examples/tree/main/citizen-ledger?file=index.ts
+https://stackblitz.com/github/sizls/pluck-examples/tree/main/citizen-ledger?file=index.ts
 ```
 
 ## What it does
@@ -25,14 +25,14 @@ The script generates a fresh operator key, runs the canonical in-memory
 demo flow for the program, prints structured output (signed proofs,
 dossier counts, envelope hashes), and exits cleanly.
 
-The flow mirrors what `pluck bureau citizen-ledger demo` (or the program's
+The flow mirrors what `pluck citizen-ledger demo` (or the program's
 documented public surface, for the imperative-only programs) does
 under the hood — see the
-[source plugin](https://github.com/sizls/pluck/tree/main/packages/pluck-bureau-citizen-ledger/src/plugin.ts)
+[source plugin](https://github.com/sizls/pluck/tree/main/packages/pluck-Pluck-citizen-ledger/src/plugin.ts)
 for the exact reference.
 
 ## See also
 
-- [Pluck Bureau docs](https://docs.pluck.run/docs/bureau/citizen-ledger)
-- [Source package](https://github.com/sizls/pluck/tree/main/packages/pluck-bureau-citizen-ledger)
-- [Browse all 48 examples](https://github.com/sizls/pluck-bureau-examples)
+- [Pluck docs](https://docs.pluck.run/docs/programs/citizen-ledger)
+- [Source package](https://github.com/sizls/pluck/tree/main/packages/pluck-Pluck-citizen-ledger)
+- [Browse all 48 examples](https://github.com/sizls/pluck-examples)

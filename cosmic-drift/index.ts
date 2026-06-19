@@ -1,6 +1,6 @@
-// Cosmic Drift — Pluck Bureau example.
+// Cosmic Drift — Pluck example.
 //
-// Mirrors the canonical `pluck bureau cosmic-drift demo` flow by invoking
+// Mirrors the canonical `pluck cosmic-drift demo` flow by invoking
 // the plugin's exported `dispatch` directly. The plugin generates a
 // fresh operator key, builds a Directive system via `createCosmicDriftSystem`,
 // runs the in-memory demo, and prints structured output.
@@ -9,9 +9,9 @@
 //   npm install && npm start
 //
 // Or open this folder in StackBlitz:
-//   https://stackblitz.com/github/sizls/pluck-bureau-examples/tree/main/cosmic-drift?file=index.ts
+//   https://stackblitz.com/github/sizls/pluck-examples/tree/main/cosmic-drift?file=index.ts
 
-import { cosmicDriftPlugin } from "@sizls/pluck-bureau-cosmic-drift";
+import { cosmicDriftPlugin } from "@sizls/pluck-cosmic-drift";
 
 console.log("cosmic-drift/example: Cosmic Drift — running canonical demo...");
 console.log("cosmic-drift/example: tagline = " + cosmicDriftPlugin.tagline);

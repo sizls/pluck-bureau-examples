@@ -1,5 +1,5 @@
 {
-  "name": "@sizls/pluck-bureau-example-counterfeit-kill",
+  "name": "@sizls/pluck-example-counterfeit-kill",
   "version": "0.0.0",
   "private": true,
   "type": "module",
@@ -7,7 +7,7 @@
     "start": "tsx index.ts"
   },
   "dependencies": {
-    "@sizls/pluck-bureau-counterfeit-kill": "latest",
+    "@sizls/pluck-counterfeit-kill": "latest",
     "@sizls/pluck-bureau-core": "latest",
     "tsx": "^4.0.0"
   }

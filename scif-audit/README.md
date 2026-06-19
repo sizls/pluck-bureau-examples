@@ -1,6 +1,6 @@
-# SCIF-Audit — Pluck Bureau example
+# SCIF-Audit — Pluck example
 
-Runnable example for [`@sizls/pluck-bureau-scif-audit`](https://www.npmjs.com/package/@sizls/pluck-bureau-scif-audit).
+Runnable example for [`@sizls/pluck-scif-audit`](https://www.npmjs.com/package/@sizls/pluck-scif-audit).
 
 > Every air-gapped facility under co-signed observation. SCIF leak attempts get cryptographic indictments by morning.
 
@@ -16,7 +16,7 @@ npm start
 Open this URL in your browser:
 
 ```
-https://stackblitz.com/github/sizls/pluck-bureau-examples/tree/main/scif-audit?file=index.ts
+https://stackblitz.com/github/sizls/pluck-examples/tree/main/scif-audit?file=index.ts
 ```
 
 ## What it does
@@ -29,13 +29,13 @@ co-fire within the 15-minute cross-program window for the same SCIF,
 takes a 1-of-1 peer GOSSIP cosign over the dossier root, and prints
 the finalized dossier digest + leak count + cosign count.
 
-This mirrors what `pluck bureau scif-audit demo` does under the hood —
+This mirrors what `pluck scif-audit demo` does under the hood —
 see the
-[source plugin](https://github.com/sizls/pluck/tree/main/packages/pluck-bureau-scif-audit/src/plugin.ts)
+[source plugin](https://github.com/sizls/pluck/tree/main/packages/pluck-Pluck-scif-audit/src/plugin.ts)
 for the full reference.
 
 ## See also
 
-- [Pluck Bureau docs](https://docs.pluck.run/docs/bureau/scif-audit)
-- [Source package](https://github.com/sizls/pluck/tree/main/packages/pluck-bureau-scif-audit)
-- [Browse all examples](https://github.com/sizls/pluck-bureau-examples)
+- [Pluck docs](https://docs.pluck.run/docs/programs/scif-audit)
+- [Source package](https://github.com/sizls/pluck/tree/main/packages/pluck-Pluck-scif-audit)
+- [Browse all examples](https://github.com/sizls/pluck-examples)

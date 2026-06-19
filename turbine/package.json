@@ -1,5 +1,5 @@
 {
-  "name": "@sizls/pluck-bureau-example-turbine",
+  "name": "@sizls/pluck-example-turbine",
   "version": "0.0.0",
   "private": true,
   "type": "module",
@@ -7,7 +7,7 @@
     "start": "tsx index.ts"
   },
   "dependencies": {
-    "@sizls/pluck-bureau-turbine": "latest",
+    "@sizls/pluck-turbine": "latest",
     "@sizls/pluck-bureau-core": "latest",
     "tsx": "^4.0.0"
   }

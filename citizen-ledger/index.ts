@@ -1,6 +1,6 @@
-// Citizen Ledger — Pluck Bureau example.
+// Citizen Ledger — Pluck example.
 //
-// Mirrors the canonical `pluck bureau citizen-ledger demo` flow by invoking
+// Mirrors the canonical `pluck citizen-ledger demo` flow by invoking
 // the plugin's exported `dispatch` directly. The plugin generates a
 // fresh operator key, builds a Directive system via `createCitizenLedgerSystem`,
 // runs the in-memory demo, and prints structured output.
@@ -9,9 +9,9 @@
 //   npm install && npm start
 //
 // Or open this folder in StackBlitz:
-//   https://stackblitz.com/github/sizls/pluck-bureau-examples/tree/main/citizen-ledger?file=index.ts
+//   https://stackblitz.com/github/sizls/pluck-examples/tree/main/citizen-ledger?file=index.ts
 
-import { citizenLedgerPlugin } from "@sizls/pluck-bureau-citizen-ledger";
+import { citizenLedgerPlugin } from "@sizls/pluck-citizen-ledger";
 
 console.log("citizen-ledger/example: Citizen Ledger — running canonical demo...");
 console.log("citizen-ledger/example: tagline = " + citizenLedgerPlugin.tagline);

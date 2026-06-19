@@ -1,6 +1,6 @@
-# Bounty — Pluck Bureau example
+# Bounty — Pluck example
 
-Runnable example for [`@sizls/pluck-bureau-bounty`](https://www.npmjs.com/package/@sizls/pluck-bureau-bounty).
+Runnable example for [`@sizls/pluck-bounty`](https://www.npmjs.com/package/@sizls/pluck-bounty).
 
 > Auto-file bug-bounty submissions — HackerOne/Bugcrowd evidence-packet builder.
 
@@ -16,7 +16,7 @@ npm start
 Open this URL in your browser:
 
 ```
-https://stackblitz.com/github/sizls/pluck-bureau-examples/tree/main/bounty?file=index.ts
+https://stackblitz.com/github/sizls/pluck-examples/tree/main/bounty?file=index.ts
 ```
 
 ## What it does
@@ -25,14 +25,14 @@ The script generates a fresh operator key, runs the canonical in-memory
 demo flow for the program, prints structured output (signed proofs,
 dossier counts, envelope hashes), and exits cleanly.
 
-The flow mirrors what `pluck bureau bounty demo` (or the program's
+The flow mirrors what `pluck bounty demo` (or the program's
 documented public surface, for the imperative-only programs) does
 under the hood — see the
-[source plugin](https://github.com/sizls/pluck/tree/main/packages/pluck-bureau-bounty/src/plugin.ts)
+[source plugin](https://github.com/sizls/pluck/tree/main/packages/pluck-Pluck-bounty/src/plugin.ts)
 for the exact reference.
 
 ## See also
 
-- [Pluck Bureau docs](https://docs.pluck.run/docs/bureau/bounty)
-- [Source package](https://github.com/sizls/pluck/tree/main/packages/pluck-bureau-bounty)
-- [Browse all 48 examples](https://github.com/sizls/pluck-bureau-examples)
+- [Pluck docs](https://docs.pluck.run/docs/programs/bounty)
+- [Source package](https://github.com/sizls/pluck/tree/main/packages/pluck-Pluck-bounty)
+- [Browse all 48 examples](https://github.com/sizls/pluck-examples)

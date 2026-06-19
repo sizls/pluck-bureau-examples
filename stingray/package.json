@@ -1,5 +1,5 @@
 {
-  "name": "@sizls/pluck-bureau-example-stingray",
+  "name": "@sizls/pluck-example-stingray",
   "version": "0.0.0",
   "private": true,
   "type": "module",
@@ -7,7 +7,7 @@
     "start": "tsx index.ts"
   },
   "dependencies": {
-    "@sizls/pluck-bureau-stingray": "latest",
+    "@sizls/pluck-stingray": "latest",
     "@sizls/pluck-bureau-core": "latest",
     "tsx": "^4.0.0"
   }
